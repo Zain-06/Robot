@@ -3,8 +3,8 @@ package org.iesalandalus.programacion.robot.vista;
 import org.iesalandalus.programacion.robot.modelo.ControladorRobot;
 import org.iesalandalus.programacion.robot.modelo.Coordenada;
 import org.iesalandalus.programacion.robot.modelo.Orientacion;
-import org.iesalandalus.programacion.robot.modelo.Zona;
 import org.iesalandalus.programacion.utilidades.Entrada;
+import org.iesalandalus.programacion.robot.modelo.Zona;
 
 public class Consola {
 
